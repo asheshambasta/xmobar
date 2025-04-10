@@ -1,3 +1,10 @@
+## Version 0.50 (unreleased)
+
+- New plugins: `PacmanUpdates`
+- `ArchUpdates` deprecated in favor of `PacmanUpdates`
+  - a deprecation notice will be shown to users of that plugin in the bar in
+    the zero updates case
+
 ## Version 0.49 (April, 2025)
 
 - New plugins: `ArchUpdates` and `Accordion` (thanks, Enrico Maria)

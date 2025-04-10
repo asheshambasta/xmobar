@@ -158,6 +158,7 @@ library
                    Xmobar.Plugins.EWMH,
                    Xmobar.Plugins.HandleReader,
                    Xmobar.Plugins.QueueReader,
+                   Xmobar.Plugins.PacmanUpdates,
                    Xmobar.Plugins.PipeReader,
                    Xmobar.Plugins.MarqueePipeReader,
                    Xmobar.Plugins.StdinReader,

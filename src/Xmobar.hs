@@ -45,6 +45,7 @@ module Xmobar (xmobar
 #endif
               , module Xmobar.Plugins.NotmuchMail
               , module Xmobar.Plugins.Monitors
+              , module Xmobar.Plugins.PacmanUpdates
               , module Xmobar.Plugins.PipeReader
               , module Xmobar.Plugins.MarqueePipeReader
               , module Xmobar.Plugins.StdinReader
@@ -74,6 +75,7 @@ import Xmobar.Plugins.Mail
 import Xmobar.Plugins.MBox
 #endif
 import Xmobar.Plugins.Monitors
+import Xmobar.Plugins.PacmanUpdates
 import Xmobar.Plugins.PipeReader
 import Xmobar.Plugins.StdinReader
 import Xmobar.Plugins.MarqueePipeReader
