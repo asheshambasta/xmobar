@@ -71,11 +71,10 @@ instance Storable SwapData where
 
   poke _ _    = pure ()
 
-
 isEnabled :: IO Bool
 isEnabled = do
-  enabled <- sysctlReadUInt "vm.swap_enabled"
-  return $ enabled == 1
+  nswapdev <- sysctlReadUInt "vm.nswapdev"
+  return $ nswapdev > 0
 
 parseMEM' :: Bool -> IO [Float]
 parseMEM' False = return []
