@@ -4,7 +4,8 @@
 - `ArchUpdates` deprecated in favor of `PacmanUpdates`
   - a deprecation notice will be shown to users of that plugin in the bar in
     the zero updates case
-- `Accordion`: new constructor to allow short version to have plugins too.
+- `Accordion`: new constructor to allow short version to have plugins too
+- `Swap`: update for FreeBSD 15
 
 ## Version 0.49 (April, 2025)
 
