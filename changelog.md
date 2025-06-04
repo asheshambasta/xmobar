@@ -1,4 +1,4 @@
-## Version 0.50 (unreleased)
+## Version 0.50 (June, 2025)
 
 - New plugins: `PacmanUpdates` (thanks, Alexander)
 - `ArchUpdates` deprecated in favor of `PacmanUpdates`
