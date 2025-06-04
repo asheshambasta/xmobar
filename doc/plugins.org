@@ -1077,8 +1077,8 @@
 ** Music monitors
 *** =MPD Args RefreshRate=
 
-    - This monitor will only be compiled if you ask for it using the
-      =with_mpd= flag. It needs [[http://hackage.haskell.org/package/libmpd/][libmpd]] 5.0 or later (available on Hackage).
+    - This monitor will only be compiled if you ask for it using the =with_mpd=
+      flag. It needs [[http://hackage.haskell.org/package/libmpd/][libmpd]] 0.10.1 or later (available on Hackage).
 
     - Aliases to =mpd=
 

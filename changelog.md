@@ -6,6 +6,7 @@
     the zero updates case
 - `Accordion`: new constructor to allow short version to have plugins too
 - `Swap`: update for FreeBSD 15
+- `MPD` compiled again by default with `all_extensions`.
 
 ## Version 0.49 (April, 2025)
 
