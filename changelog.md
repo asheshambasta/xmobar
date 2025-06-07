@@ -1,3 +1,7 @@
+## Version 0.51 (unrelease)
+
+- base dependency relaxed to 4.21
+
 ## Version 0.50 (June, 2025)
 
 - New plugins: `PacmanUpdates` (thanks, Alexander)
