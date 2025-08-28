@@ -19,12 +19,10 @@ module Xmobar (xmobar
               , xmobarMain
               , defaultConfig
               , configFromArgs
-              , tenthSeconds
-              , doEveryTenthSeconds
               , Runnable (..)
-              , Exec (..)
               , Command (..)
               , SignalType (..)
+              , module Xmobar.Run.Exec
               , module Xmobar.Config.Types
               , module Xmobar.Config.Parse
               , module Xmobar.Plugins.Accordion
