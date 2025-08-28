@@ -3,7 +3,7 @@
 -----------------------------------------------------------------------------
 -- |
 -- Module      :  Xmobar
--- Copyright   :  (c) 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022 Jose Antonio Ortega Ruiz
+-- Copyright   :  (c) 2011-2015, 2017-2019, 2022, 2025 Jose Antonio Ortega Ruiz
 --                (c) 2007 Andrea Rossato
 -- License     :  BSD-style (see LICENSE)
 --
@@ -20,6 +20,7 @@ module Xmobar (xmobar
               , defaultConfig
               , configFromArgs
               , tenthSeconds
+              , doEveryTenthSeconds
               , Runnable (..)
               , Exec (..)
               , Command (..)
