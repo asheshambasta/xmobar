@@ -29,7 +29,7 @@ Here is how to set it up:
     home.stateversion = "24.05";
   
     imports = [
-      inputs.nixmobar.homemodules.mainmodule
+      inputs.nixmobar.homeModules.mainmodule
       # Other imports go here.
     ];
   
