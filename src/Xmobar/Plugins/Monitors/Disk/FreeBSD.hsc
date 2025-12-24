@@ -39,7 +39,7 @@ import Xmobar.Plugins.Monitors.Disk.Common (
   , Path
   )
 
-import qualified Control.Exception.Extensible as E
+import qualified Control.Exception as E
 import qualified Data.List as DL
 import qualified Data.Map as DM
 import qualified Data.Set as DS

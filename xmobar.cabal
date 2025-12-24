@@ -208,7 +208,6 @@ library
                   containers,
                   directory,
                   extra,
-                  extensible-exceptions == 0.1.*,
                   filepath,
                   mtl >= 2.1 && < 2.4,
                   old-locale,
