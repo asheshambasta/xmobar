@@ -26,7 +26,6 @@ module Xmobar (xmobar
               , module Xmobar.Config.Types
               , module Xmobar.Config.Parse
               , module Xmobar.Plugins.Accordion
-              , module Xmobar.Plugins.ArchUpdates
               , module Xmobar.Plugins.BufferedPipeReader
               , module Xmobar.Plugins.CommandReader
               , module Xmobar.Plugins.Date
@@ -56,7 +55,6 @@ import Xmobar.Run.Exec
 import Xmobar.Config.Types
 import Xmobar.Config.Parse
 import Xmobar.Plugins.Accordion
-import Xmobar.Plugins.ArchUpdates
 import Xmobar.Plugins.Command
 import Xmobar.Plugins.BufferedPipeReader
 import Xmobar.Plugins.CommandReader

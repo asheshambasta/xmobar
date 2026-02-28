@@ -1364,24 +1364,11 @@
     network error)
   - Example:
     #+begin_src haskell
-      ArchUpdates ("<fc=green>up to date</fc>",
-                   "<fc=yellow>1 update</fc>,
-                   "<fc=red>? updates</fc>",
-                   "<fc=red>!Pacman Error!</fc>")
+      PacmanUpdates ("<fc=green>up to date</fc>",
+                     "<fc=yellow>1 update</fc>,
+                     "<fc=red>? updates</fc>",
+                     "<fc=red>!Pacman Error!</fc>")
                    600
-    #+end_src
-
-*** =ArchUpdates (Zero, One, Many) Rate=
-
-  - *This plugin is deprecated. Use =PacmanUpdates= instead.*
-  - Aliases to =arch=
-  - Same As:
-    #+begin_src haskell
-      PacmanUpdates  (Zero,
-                      One,
-                      Many,
-                      "pacman: Unknown cause of failure.")
-                     Rate
     #+end_src
 
 *** =makeAccordion Tuning [Runnable]=
