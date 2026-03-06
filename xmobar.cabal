@@ -220,6 +220,7 @@ library
                   transformers,
                   unix,
                   utf8-string >= 0.3 && < 1.1,
+                  vector,
                   X11 >= 1.6.1
 
     if impl(ghc < 8.0.2)

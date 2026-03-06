@@ -1,4 +1,5 @@
 {-# LANGUAGE TypeOperators, CPP #-}
+{-# LANGUAGE DataKinds #-}
 ------------------------------------------------------------------------------
 -- |
 -- Module: Xmobar.Run.Types
@@ -60,7 +61,9 @@ infixr :*:
 runnableTypes :: Command :*: Monitors :*: Date :*: PipeReader :*:
                  BufferedPipeReader :*: CommandReader :*: StdinReader :*:
                  XMonadLog :*: EWMH :*: Kbd :*: Locks :*: NotmuchMail :*:
-                 PacmanUpdates :*:
+                 PacmanUpdatesDeprecated :*:
+                 PacmanUpdates False :*:
+                 PacmanUpdates True :*:
 #ifdef INOTIFY
                  Mail :*: MBox :*:
 #endif
