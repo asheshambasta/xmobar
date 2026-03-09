@@ -1355,6 +1355,7 @@
 
 *** =PacmanUpdates (Zero, One, Many, Error) Rate=
 
+  - *This constructor is deprecated. Use =PacmanUpdatesK= or =PacmanUpdatesNoK= instead.*
   - Aliases to =pacman=
   - =Zero=: a =String= to use when the system is up to date.
   - =One=: a =String= to use when only one update is available.
@@ -1369,6 +1370,48 @@
                      "<fc=red>? updates</fc>",
                      "<fc=red>!Pacman Error!</fc>")
                    600
+    #+end_src
+
+*** =PacmanUpdatesK Rate KernName (Bool -> Either String (Int, Bool) -> String)=
+
+  - Aliases to =pacman=
+  - =KernName=: a =String= containing the name of the kernel package, e.g. `linux`, `linux-lts`, …
+  - =(Bool -> Either String (Int, Bool) -> String)=: a function producing the
+    string to be shown by the plugin; it is fed with a `Bool` telling whether
+    the running kernel is older than the installed kernel, and an `Int` and
+    `Bool` telling the number of available updates and whether one of them is a
+    kernel update (or an error message if `checkupdates` fails).
+  - Example:
+    #+begin_src haskell
+      PacmanUpdatesK
+          600
+          "linux"
+          $ \oldKern mayb -> (if oldKern then "Running old kernel!" else "") ++
+                case mayb of
+                    Left _ -> "Some error occurred!"
+                    Right (0, False) -> "Up to date"
+                    Right (n, pendingK) | n >= 1 -> show n ++ " updates available"
+                                                  ++ if pendingK then " including a kernel update" else ""
+                    _ -> error "This is impossible"
+    #+end_src
+
+*** =PacmanUpdatesNoK Rate (Bool -> Either String Int -> String)=
+
+  - Aliases to =pacman=
+  - =(Bool -> Either String Int -> String)=: a function producing the
+    string to be shown by the plugin; it is fed with a `Bool` telling whether
+    the running kernel is older than the installed kernel, and an `Int` telling
+    the number of available updates (or an error message if `checkupdates` fails).
+  - Example:
+    #+begin_src haskell
+      PacmanUpdatesNoK
+          600
+          $ \oldKern mayb -> (if oldKern then "Running old kernel!" else "") ++
+                case mayb of
+                    Left _ -> "Some error occurred!"
+                    Right 0 -> ""
+                    Right n | n >= 1 -> show n ++ " updates available"
+                    _ -> error "impossible"
     #+end_src
 
 *** =makeAccordion Tuning [Runnable]=
