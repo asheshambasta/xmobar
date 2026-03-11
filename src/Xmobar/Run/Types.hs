@@ -61,8 +61,6 @@ infixr :*:
 runnableTypes :: Command :*: Monitors :*: Date :*: PipeReader :*:
                  BufferedPipeReader :*: CommandReader :*: StdinReader :*:
                  XMonadLog :*: EWMH :*: Kbd :*: Locks :*: NotmuchMail :*:
-                 PacmanUpdates False :*:
-                 PacmanUpdates True :*:
 #ifdef INOTIFY
                  Mail :*: MBox :*:
 #endif
