@@ -63,7 +63,7 @@ defaultTuning = Tuning {
   , shrink = "><"
 }
 
-instance (Exec a, Read a, Show a) => Exec (Accordion a) where
+instance Exec a => Exec (Accordion a) where
   alias (Accordion Tuning { alias' = name } _ _) = name
   start (Accordion Tuning { initial = initial'
                           , expand = expandIcon
