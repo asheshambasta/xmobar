@@ -26,6 +26,7 @@ extra-source-files: readme.org, changelog.md,
                     etc/xmobar.hs,
                     etc/xmonadpropwrite.hs,
                     etc/xmobar.el
+                    etc/notify-once.sh
 
 source-repository head
   type:      git
