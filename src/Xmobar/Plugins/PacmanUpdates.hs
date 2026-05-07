@@ -1,7 +1,6 @@
 {-# LANGUAGE CPP #-}
 {-# LANGUAGE LambdaCase #-}
 {-# LANGUAGE DataKinds #-}
-{-# LANGUAGE TypeApplications #-}
 {-# LANGUAGE TypeFamilyDependencies #-}
 {-# LANGUAGE PatternSynonyms #-}
 {-# LANGUAGE ViewPatterns #-}
@@ -12,7 +11,7 @@
 
 {- |
 Module      :  Plugins.Monitors.PacmanUpdates
-Copyright   :  (c) 2024 Enrico Maria De Angelis
+Copyright   :  (c) 2024, 2026 Enrico Maria De Angelis
             ,  (c) 2025 Alexander Pankoff
             ,  (c) 2026 Enrico Maria De Angelis
 License     :  BSD-style (see LICENSE)
@@ -26,9 +25,7 @@ available (provided the name of the kernel package), and whether the running ker
 than the installed one.
 -}
 module Xmobar.Plugins.PacmanUpdates (
-    {-# DEPRECATED "This ctor is DEPRECATED;\
- please use `PacmanUpdates` type and `PacmanUpdatesK`\
- and `PacmanUpdatesNoK` constructors instead." #-}
+    {-# DEPRECATED "This ctor is DEPRECATED; please use `PacmanUpdates` type and `PacmanUpdatesK` and `PacmanUpdatesNoK` constructors instead." #-}
     pattern PacmanUpdates
   , PacmanUpdates ()
   , pattern PacmanUpdatesK

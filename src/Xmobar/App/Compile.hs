@@ -3,7 +3,7 @@
 ------------------------------------------------------------------------------
 -- |
 -- Module: Xmobar.App.Compile
--- Copyright: (c) 2018 Jose Antonio Ortega Ruiz
+-- Copyright: (c) 2018, 2026 Jose Antonio Ortega Ruiz
 -- License: BSD3-style (see LICENSE)
 --
 -- Maintainer: jao@gnu.org
@@ -20,7 +20,7 @@
 module Xmobar.App.Compile(recompile, trace, xmessage) where
 
 import Control.Monad.IO.Class
-import Control.Exception (bracket, SomeException(..))
+import Control.Exception (SomeException(..))
 import qualified Control.Exception as E
 import Control.Monad (filterM, when)
 import Data.List ((\\))
@@ -141,7 +141,7 @@ recompile confDir dataDir execName force verb = liftIO $ do
           else shouldRecompile verb src bin lib
     if sc
       then do
-        status <- bracket (openFile err WriteMode) hClose $
+        status <- withFile err WriteMode $
                     \errHandle ->
                       waitForProcess =<<
                         if useScript

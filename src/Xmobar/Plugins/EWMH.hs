@@ -232,7 +232,7 @@ updateClientList _ = do
  where
     unmanage w = asks display >>= \d -> liftIO $ selectInput d w 0
     listen w = asks display >>= \d -> liftIO $ selectInput d w propertyChangeMask
-    update w = mapM_ (($ w) . snd) clientHandlers
+    update w = mapM_ (`snd` w) clientHandlers
 
 modifyClient :: Window -> (Client -> Client) -> M ()
 modifyClient w f = modify (\s -> s { clients = Map.alter f' w $ clients s })
